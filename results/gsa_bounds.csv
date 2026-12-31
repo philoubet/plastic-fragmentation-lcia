@@ -1,0 +1,78 @@
+polymer,parameter,source,raw_min,raw_max,min,max,constant,n_literature,fC_fixed
+PHA,SSDR mass loss,literature min-max,66.15625,1680.0,66.15625,1680.0,False,7.0,0.99498743710662
+PHA,SSDR CO2,literature min-max,35.24546828,1534.0,35.24546828,1534.0,False,15.0,0.99498743710662
+PHA,MaP sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PHA,MP2 sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PHA,MaP resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PHA,MP2 resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PHA,Burial,transport bounds,0.0017282,0.043,0.0017282,0.043,False,,0.99498743710662
+PLA,SSDR mass loss,literature min-max,0.001,7.49,0.001,7.49,False,5.0,0.99498743710662
+PLA,SSDR CO2,literature min-max,0.001,0.297289474,0.001,0.297289474,False,2.0,0.99498743710662
+PLA,MaP sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PLA,MP2 sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PLA,MaP resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PLA,MP2 resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PLA,Burial,transport bounds,0.0017282,0.043,0.0017282,0.043,False,,0.99498743710662
+PA/Nylon,SSDR mass loss,literature min-max,0.001,320.2564173,0.001,320.2564173,False,2.0,0.99498743710662
+PA/Nylon,SSDR CO2,literature min-max,0.001,45.6,0.001,45.6,False,2.0,0.99498743710662
+PA/Nylon,MaP sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PA/Nylon,MP2 sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PA/Nylon,MaP resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PA/Nylon,MP2 resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PA/Nylon,Burial,transport bounds,0.0017282,0.043,0.0017282,0.043,False,,0.99498743710662
+PET,SSDR mass loss,literature min-max,0.001,10.557,0.001,10.557,False,4.0,0.99498743710662
+PET,SSDR CO2,assumed factor range (no observed spread),0.001,0.001,0.00010000000000000002,0.010000000000000002,False,1.0,0.99498743710662
+PET,MaP sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PET,MP2 sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PET,MaP resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PET,MP2 resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PET,Burial,transport bounds,0.0017282,0.043,0.0017282,0.043,False,,0.99498743710662
+PU,SSDR mass loss,literature min-max,0.001,63.75,0.001,63.75,False,2.0,0.99498743710662
+PU,SSDR CO2,assumed factor range (no observed spread),0.001,0.001,0.00010000000000000002,0.010000000000000002,False,1.0,0.99498743710662
+PU,MaP sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PU,MP2 sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PU,MaP resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PU,MP2 resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PU,Burial,transport bounds,0.0017282,0.043,0.0017282,0.043,False,,0.99498743710662
+PVC,SSDR mass loss,literature min-max,0.001,0.1,0.001,0.1,False,2.0,0.99498743710662
+PVC,SSDR CO2,assumed factor range (no observed spread),0.001,0.001,0.00010000000000000002,0.010000000000000002,False,1.0,0.99498743710662
+PVC,MaP sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PVC,MP2 sedimentation,transport bounds,9.22,55.32,9.22,55.32,False,,0.99498743710662
+PVC,MaP resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PVC,MP2 resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PVC,Burial,transport bounds,0.0017282,0.043,0.0017282,0.043,False,,0.99498743710662
+PP,SSDR mass loss,literature min-max,0.001,7.6,0.001,7.6,False,4.0,0.99498743710662
+PP,SSDR CO2,assumed factor range (no observed spread),0.001,0.001,0.00010000000000000002,0.010000000000000002,False,2.0,0.99498743710662
+PP,MaP sedimentation,transport bounds,0.007,0.046,0.007,0.046,False,,0.99498743710662
+PP,MP2 sedimentation,transport bounds,0.007,0.046,0.007,0.046,False,,0.99498743710662
+PP,MaP resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PP,MP2 resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PP,Burial,transport bounds,0.0017282,0.043,0.0017282,0.043,False,,0.99498743710662
+HDPE,SSDR mass loss,literature min-max,0.001,12.0,0.001,12.0,False,4.0,0.99498743710662
+HDPE,SSDR CO2,assumed factor range (no observed spread),0.001,0.001,0.00010000000000000002,0.010000000000000002,False,1.0,0.99498743710662
+HDPE,MaP sedimentation,transport bounds,0.007,0.046,0.007,0.046,False,,0.99498743710662
+HDPE,MP2 sedimentation,transport bounds,0.007,0.046,0.007,0.046,False,,0.99498743710662
+HDPE,MaP resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+HDPE,MP2 resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+HDPE,Burial,transport bounds,0.0017282,0.043,0.0017282,0.043,False,,0.99498743710662
+LDPE,SSDR mass loss,literature min-max,0.169,38.02,0.169,38.02,False,3.0,0.99498743710662
+LDPE,SSDR CO2,literature min-max,0.001,5.66,0.001,5.66,False,8.0,0.99498743710662
+LDPE,MaP sedimentation,transport bounds,0.007,0.046,0.007,0.046,False,,0.99498743710662
+LDPE,MP2 sedimentation,transport bounds,0.007,0.046,0.007,0.046,False,,0.99498743710662
+LDPE,MaP resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+LDPE,MP2 resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+LDPE,Burial,transport bounds,0.0017282,0.043,0.0017282,0.043,False,,0.99498743710662
+PS,SSDR mass loss,literature min-max,0.001,1.0,0.001,1.0,False,3.0,0.99498743710662
+PS,SSDR CO2,assumed factor range (no observed spread),0.001,0.001,0.00010000000000000002,0.010000000000000002,False,1.0,0.99498743710662
+PS,MaP sedimentation,transport bounds,0.007,0.046,0.007,0.046,False,,0.99498743710662
+PS,MP2 sedimentation,transport bounds,0.007,0.046,0.007,0.046,False,,0.99498743710662
+PS,MaP resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PS,MP2 resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,0.99498743710662
+PS,Burial,transport bounds,0.0017282,0.043,0.0017282,0.043,False,,0.99498743710662
+EPS,SSDR mass loss,literature min-max,0.001,1.0,0.001,1.0,False,2.0,13.416407864998739
+EPS,SSDR CO2,assumed factor range (no observed spread),0.001,0.001,0.00010000000000000002,0.010000000000000002,False,1.0,13.416407864998739
+EPS,MaP sedimentation,transport bounds,1e-07,0.007,1e-07,0.007,False,,13.416407864998739
+EPS,MP2 sedimentation,transport bounds,1e-07,0.007,1e-07,0.007,False,,13.416407864998739
+EPS,MaP resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,13.416407864998739
+EPS,MP2 resuspension,transport bounds,0.01679,0.42,0.01679,0.42,False,,13.416407864998739
+EPS,Burial,transport bounds,0.0017282,0.043,0.0017282,0.043,False,,13.416407864998739

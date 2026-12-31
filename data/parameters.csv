@@ -1,0 +1,45 @@
+parameter,scope,value,min,max,unit,source,note
+SSDR_MarILCA,PHA,,7.55,1680,um/yr,Corella-Puertas et al. (2023); historical MarILCA calculator,Historical comparator only; not the revised literature SSDR.
+fC,PHA,,0.9,1.1,1,Historical MarILCA parameterization,Surface area correction; nominal geometric mean; fixed in GSA.
+k_sed,PHA,,9.22,55.32,1/yr,"MarILCA transport parameterization (Saadi et al. 2025, manuscript attribution)",Same nominal rate for MaP and MP2; varied independently in GSA.
+SSDR_MarILCA,PLA,,0.001,7.5,um/yr,Corella-Puertas et al. (2023); historical MarILCA calculator,Historical comparator only; not the revised literature SSDR.
+fC,PLA,,0.9,1.1,1,Historical MarILCA parameterization,Surface area correction; nominal geometric mean; fixed in GSA.
+k_sed,PLA,,9.22,55.32,1/yr,"MarILCA transport parameterization (Saadi et al. 2025, manuscript attribution)",Same nominal rate for MaP and MP2; varied independently in GSA.
+SSDR_MarILCA,PA/Nylon,,0.032,320,um/yr,Corella-Puertas et al. (2023); historical MarILCA calculator,Historical comparator only; not the revised literature SSDR.
+fC,PA/Nylon,,0.9,1.1,1,Historical MarILCA parameterization,Surface area correction; nominal geometric mean; fixed in GSA.
+k_sed,PA/Nylon,,9.22,55.32,1/yr,"MarILCA transport parameterization (Saadi et al. 2025, manuscript attribution)",Same nominal rate for MaP and MP2; varied independently in GSA.
+SSDR_MarILCA,PET,,0.001,105,um/yr,Corella-Puertas et al. (2023); historical MarILCA calculator,Historical comparator only; not the revised literature SSDR.
+fC,PET,,0.9,1.1,1,Historical MarILCA parameterization,Surface area correction; nominal geometric mean; fixed in GSA.
+k_sed,PET,,9.22,55.32,1/yr,"MarILCA transport parameterization (Saadi et al. 2025, manuscript attribution)",Same nominal rate for MaP and MP2; varied independently in GSA.
+SSDR_MarILCA,PU,,0.001,63.8,um/yr,Corella-Puertas et al. (2023); historical MarILCA calculator,Historical comparator only; not the revised literature SSDR.
+fC,PU,,0.9,1.1,1,Historical MarILCA parameterization,Surface area correction; nominal geometric mean; fixed in GSA.
+k_sed,PU,,9.22,55.32,1/yr,"MarILCA transport parameterization (Saadi et al. 2025, manuscript attribution)",Same nominal rate for MaP and MP2; varied independently in GSA.
+SSDR_MarILCA,PVC,,0.001,0.1,um/yr,Corella-Puertas et al. (2023); historical MarILCA calculator,Historical comparator only; not the revised literature SSDR.
+fC,PVC,,0.9,1.1,1,Historical MarILCA parameterization,Surface area correction; nominal geometric mean; fixed in GSA.
+k_sed,PVC,,9.22,55.32,1/yr,"MarILCA transport parameterization (Saadi et al. 2025, manuscript attribution)",Same nominal rate for MaP and MP2; varied independently in GSA.
+SSDR_MarILCA,PP,,0.2,7.6,um/yr,Corella-Puertas et al. (2023); historical MarILCA calculator,Historical comparator only; not the revised literature SSDR.
+fC,PP,,0.9,1.1,1,Historical MarILCA parameterization,Surface area correction; nominal geometric mean; fixed in GSA.
+k_sed,PP,,0.007,0.046,1/yr,"MarILCA transport parameterization (Saadi et al. 2025, manuscript attribution)",Same nominal rate for MaP and MP2; varied independently in GSA.
+SSDR_MarILCA,HDPE,,0.001,12,um/yr,Corella-Puertas et al. (2023); historical MarILCA calculator,Historical comparator only; not the revised literature SSDR.
+fC,HDPE,,0.9,1.1,1,Historical MarILCA parameterization,Surface area correction; nominal geometric mean; fixed in GSA.
+k_sed,HDPE,,0.007,0.046,1/yr,"MarILCA transport parameterization (Saadi et al. 2025, manuscript attribution)",Same nominal rate for MaP and MP2; varied independently in GSA.
+SSDR_MarILCA,LDPE,,0.001,38,um/yr,Corella-Puertas et al. (2023); historical MarILCA calculator,Historical comparator only; not the revised literature SSDR.
+fC,LDPE,,0.9,1.1,1,Historical MarILCA parameterization,Surface area correction; nominal geometric mean; fixed in GSA.
+k_sed,LDPE,,0.007,0.046,1/yr,"MarILCA transport parameterization (Saadi et al. 2025, manuscript attribution)",Same nominal rate for MaP and MP2; varied independently in GSA.
+SSDR_MarILCA,PS,,0.001,1,um/yr,Corella-Puertas et al. (2023); historical MarILCA calculator,Historical comparator only; not the revised literature SSDR.
+fC,PS,,0.9,1.1,1,Historical MarILCA parameterization,Surface area correction; nominal geometric mean; fixed in GSA.
+k_sed,PS,,0.007,0.046,1/yr,"MarILCA transport parameterization (Saadi et al. 2025, manuscript attribution)",Same nominal rate for MaP and MP2; varied independently in GSA.
+SSDR_MarILCA,EPS,,0.001,1,um/yr,Corella-Puertas et al. (2023); historical MarILCA calculator,Historical comparator only; not the revised literature SSDR.
+fC,EPS,,3,60,1,Historical MarILCA parameterization,Surface area correction; nominal geometric mean; fixed in GSA.
+k_sed,EPS,,1e-07,0.007,1/yr,"MarILCA transport parameterization (Saadi et al. 2025, manuscript attribution)",Same nominal rate for MaP and MP2; varied independently in GSA.
+k_resus,all,,0.01679,0.42,1/yr,Quik et al. (2023); source in original code,Same nominal rate for MaP and MP2.
+k_burial,all,,0.0017282,0.043,1/yr,Quik et al. (2023); source in original code,Removal from modelled surface sediments.
+geometry_factor,sphere,4,,,1,Historical geometry convention in original code,Effective coefficient = 2 * geometry_factor * fC / dimension in m; not necessarily literal geometric SA/V.
+geometry_factor,fiber,3,,,1,Historical geometry convention in original code,Effective coefficient = 2 * geometry_factor * fC / dimension in m; not necessarily literal geometric SA/V.
+geometry_factor,film,2,,,1,Historical geometry convention in original code,Effective coefficient = 2 * geometry_factor * fC / dimension in m; not necessarily literal geometric SA/V.
+EEF,water,1067.51,,,PAF m3/kg,"Corella-Puertas et al. (2023); Saadi et al. (2025), manuscript attribution",Midpoint exposure-effect factor.
+depth,water,100.0,,,m,Original model parameterization,Used for endpoint conversion; verify primary attribution before release.
+SDF,water,0.45,,,1,Original model parameterization,Severity damage factor used for endpoint conversion; verify primary attribution before release.
+EEF,sediment,16.17,,,PAF m3/kg,"Corella-Puertas et al. (2023); Saadi et al. (2025), manuscript attribution",Midpoint exposure-effect factor.
+depth,sediment,0.1,,,m,Original model parameterization,Used for endpoint conversion; verify primary attribution before release.
+SDF,sediment,0.55,,,1,Original model parameterization,Severity damage factor used for endpoint conversion; verify primary attribution before release.

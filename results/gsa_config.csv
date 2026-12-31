@@ -1,0 +1,2 @@
+N,replicates,seed,co2_fallback_factor,fC_sampled,macro_shape,macro_size_mm,micro_shape,micro_size_mm
+8192,8,2026,10.0,False,film,1.0,sphere,0.1

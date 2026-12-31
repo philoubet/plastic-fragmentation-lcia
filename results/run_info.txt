@@ -1,0 +1,9 @@
+Python 3.11.5
+numpy 1.26.2
+pandas 2.1.4
+scipy 1.11.4
+matplotlib 3.8.0
+
+Input SHA-256:
+SSDR_literature.csv: d77f977ba33dcc615561898f3288cec7c46ccdcd7040098736de9c5b9405316c
+parameters.csv: d527cd62ec63d6b6ab91d07ea03528a8a698fd1ff5ce82a02ecb9fe4e7422228
